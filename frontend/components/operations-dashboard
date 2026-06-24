@@ -1,0 +1,12 @@
+import { useState, useEffect } from "react"
+
+export default function Dashboard() {
+
+    const [sensorData, setSensorData] = useState({
+  temperature: 0,
+  vibration: 0,
+  wind_speed: 0,
+  rpm: 0,
+  power_output: 0,
+})
+}
